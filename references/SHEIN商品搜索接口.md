@@ -65,7 +65,14 @@ goodsScore,reviewNum,similarNum,similarNumUpdateTime,onSaleTime,
 mallSold,mallOpenTime,createTime,updateTime
 ```
 
-接口不接受 `siteUID`、商品状态、图片字段或精确视觉相似数；视觉相似数仅用 Min/Max。
+接口不接受 `siteUID`、商品状态、图片字段或精确同款数；同款数（跟卖数）仅用 Min/Max。
+
+## 同款数（跟卖数）评估口径
+
+- `similarNum` 对外统一称为“同款数（跟卖数）”，表示销售同一款商品的同行数量。
+- 数值越大，同行越多、同质化竞争越强，通常核价通过概率也越低。
+- 非工厂型卖家优先选择同款数不超过 10 的商品；超过 20 的候选默认降级或剔除，除非存在明确的价格、渠道、产品差异化或运营优势。
+- 将同款数作为重要竞争指标，但同时结合销量及增长、供货价、商品价格、评价、上架时间和卖家自身能力综合判断。
 
 ## 响应
 
